@@ -47,13 +47,15 @@
 
 #Q6
 
-# def countup(n):
-#     if n==5:
-#         print("Stop")
+# def fun(n):
+#     if n == 1:
+#         print(1)
 #         return
+
+#     fun(n - 1)
 #     print(n)
-#     countup(n+1)
-# countup(1)
+
+# fun(4)
 
 #Q7
 # add=0
@@ -87,14 +89,85 @@
 #     if y <= 0:
 #         return 1
 #     return x * power(x,y-1)
-# print(power(3,1))
+# print(power(3,3))
 
 #11
-
-def sum_of_digits(n):
-    if n==0:
-        return 0
-    return  sum_of_digits(n//10)
-print(sum_of_digits(583))
+# def count_digit(n):
+#     if n<10:
+#         return 1
+#     return 1 + count_digit(n//10)
+# print(count_digit(435))
 
 #12
+# def reverse_text(text):
+#     if len(text)<=0:
+#         return text
+#     return text[-1]+reverse_text(text[ : -1])
+# print(reverse_text("cat"))
+#13
+
+# def fibonacci(n):
+#     if n == 0:
+#         return 0
+#     if n == 1:
+#         return 1
+
+#     return fibonacci(n - 1) + fibonacci(n - 2)
+
+# print(fibonacci(6))
+
+# count = 0
+# def fun(n,count):
+   
+#     if n == count:
+        
+#         return
+#     count+=1
+#     print(count)
+   
+#     fun(n,count)
+   
+
+# fun(4,count)
+
+
+# #14
+# def max_digit(n):
+#     if n ==0:
+#         return 0
+#     last_digit = n%10
+#     match_digit =max_digit( n//10)
+#     if last_digit>match_digit:
+#        return last_digit
+#     else:
+#         return match_digit
+# print(max_digit(0))
+
+#15
+# def mystery(n):
+#     if n <= 1:
+#         return n
+
+#     return mystery(n - 1) + mystery(n - 2)
+# print (mystery(4))
+# print (mystery(0))
+# print (mystery(1))
+# print (mystery(2))
+
+#16
+# def factorial(n):
+#     if n == 0:
+#         return 1
+
+#     return n * factorial(n - 1)
+# print(factorial(0))
+
+#17
+# def stop_at_zero(n):
+#     if n == 0:
+#         return
+
+#     stop_at_zero(n)
+
+#18
+#RecursionError
