@@ -98,23 +98,23 @@
 #     return 1 + count_digit(n//10)
 # print(count_digit(435))
 
-#12
-# def reverse_text(text):
-#     if len(text)<=0:
-#         return text
-#     return text[-1]+reverse_text(text[ : -1])
-# print(reverse_text("cat"))
-#13
+12
+def reverse_text(text):
+    if len(text)<=0:
+        return text
+    return text[-1]+reverse_text(text[ : -1])
+print(reverse_text("cat"))
+# #13
 
-# def fibonacci(n):
-#     if n == 0:
-#         return 0
-#     if n == 1:
-#         return 1
+def fibonacci(n):
+    if n == 0:
+        return 0
+    if n == 1:
+        return 1
 
-#     return fibonacci(n - 1) + fibonacci(n - 2)
+    return fibonacci(n - 1) + fibonacci(n - 2)
 
-# print(fibonacci(6))
+print(fibonacci(5))
 
 # count = 0
 # def fun(n,count):
@@ -171,3 +171,6 @@
 
 #18
 #RecursionError
+# 18
+#RecursionError error will occur . when we call function too many time it will go deeper and deeper inside a function without
+#  finishing that outer function and it will take more and more frames inside the functions.
