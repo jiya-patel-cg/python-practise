@@ -26,10 +26,17 @@
 # numbers(10)
 
 # que 4
-count = 0
-def numbers():
-    global count
-
+# count = 0
+# def digit_counter(number,target):
+#     if number==0:
+#         return
+#     num= number%10
+#     global count
+#     if num==target:
+#         count+=1
+#     digit_counter(number//10,target)
+# digit_counter(5252525,2)
+# print(count)
 
 
 # # que 5
@@ -63,3 +70,42 @@ def numbers():
 # contain_digit(4826,6)
 
 # que 8
+
+
+# def string_length(s):
+#     if s == "":
+#         return 0
+#     return 1 + string_length(s[1:])
+
+
+# print(string_length("coding"))
+
+
+
+#9
+# def count_vowels(s):
+#     if s == "":
+#         return 0
+#     if s[0] in "aeiou":
+#         return 1 + count_vowels(s[1:])
+#     return count_vowels(s[1:])
+
+
+# print(count_vowels("education"))
+
+#10
+
+
+
+def palindrome(str,i,j):
+    if i<j:
+        if str[i]!=str[j]:
+            return False
+    else:
+        return True
+    i+=1
+    j-=1
+    return palindrome(str,i,j)
+str = "level"
+print(palindrome(str,0,len(str)-1))
+
